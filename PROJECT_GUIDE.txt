@@ -1,0 +1,58 @@
+MARKET RESEARCH GENERATOR PROJECT GUIDE
+=====================================
+
+ROOT FILES:
+main_app.py - Main application entry point that orchestrates the entire market research pipeline
+config.py - Configuration file containing all application settings and parameters
+config_editor.py - Interactive tool for editing and validating configuration settings
+setup_enhanced.py - Enhanced setup script for installing dependencies and configuring the environment
+setup_env.py - Environment setup script for initial project configuration
+requirements.txt - Python package dependencies list for the project
+
+FOLDERS:
+pipeline/ - Core processing modules for the market research workflow
+debug/ - Testing and debugging utilities for development and troubleshooting
+docs/ - Project documentation, guides, and reference materials
+logs/ - Application log files for monitoring and debugging
+
+PIPELINE MODULES:
+pipeline/types.py - Data type definitions and structures used throughout the pipeline
+pipeline/logger_config.py - Logging configuration and setup for all pipeline components
+pipeline/error_handler.py - Centralized error handling and exception management system
+pipeline/config_validator.py - Configuration validation and integrity checking
+pipeline/query_generator.py - Generates search queries based on research requirements
+pipeline/web_search.py - Performs web searches using various search engines and APIs
+pipeline/parallel_search.py - Executes multiple searches concurrently for improved performance
+pipeline/relevance_analyzer.py - Analyzes search results for relevance and quality
+pipeline/report_writer.py - Generates comprehensive market research reports
+pipeline/pdf_generator.py - Converts reports to PDF format with proper formatting
+pipeline/token_tracker.py - Monitors and tracks API token usage and costs
+
+DEBUG UTILITIES:
+debug/__init__.py - Package initialization for debug module
+debug/api_test.py - Tests for API integrations and external service connections
+debug/component_test.py - Individual component testing and validation
+debug/performance_test.py - Performance benchmarking and optimization testing
+debug/run_all_tests.py - Master script to execute all debug tests simultaneously
+
+DOCUMENTATION:
+docs/README.md - Main project overview and getting started guide
+docs/README_NEW_FEATURES.md - Documentation of new features and recent updates
+docs/PROJECT_STRUCTURE.md - Detailed project architecture and file organization
+docs/prompts.md - AI prompt templates and usage guidelines
+docs/prompts.txt - Raw prompt text for AI model interactions
+docs/report_writer_styles.md - Style guidelines and formatting rules for reports
+docs/ERROR_HANDLING_GUIDE.md - Comprehensive error troubleshooting and resolution guide
+docs/Integration Guide PDF.pdf - PDF guide for integrating the system with other tools
+docs/image (1)-1.png - Screenshot or diagram for documentation purposes
+
+LOG FILES:
+logs/config.log - Configuration-related logging and changes
+logs/main_app.log - Main application execution and workflow logging
+logs/parallel_search.log - Parallel search operations and performance metrics
+logs/pdf_generator.log - PDF generation process and error logging
+logs/query_generator.log - Query generation and optimization logging
+logs/relevance_analyzer.log - Relevance analysis results and scoring logs
+logs/report_writer.log - Report generation and formatting logs
+logs/token_tracker.log - API token usage tracking and cost monitoring
+logs/web_search.log - Web search operations and API response logging
